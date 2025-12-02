@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("kepek/hatter.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    display: grid;
+    grid-template-areas: 
+    'h h h h h'
+    'n n n n n'
+    'as ar ar ar ar'
+    'f f f f f';
+    grid-column-gap: 10px;
+    width: 80%;
+    max-width: 1000px;
+    background-color: rgb(255, 255, 230);
+    margin: auto;
+}
+
+header{
+    grid-area: h;
+    opacity: 0.8;
+    background-image: url("kepek/fejlec.jpg");
+    height: 550px;
+    color: red;
+    font-weight: bold;
+    font-family: cursive;
+    text-align: center;
+}
+
+header h1{
+    padding-top: 60px;
+}
+
+nav{
+    grid-area: n;
+    background-color: red;
+    height: 50px;
+    text-align: center;
+}
+
+nav ul{
+    padding-left: 0;
+    margin: 0;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+nav li{
+    border-top: 1px white solid;
+    border-bottom: 1px white solid;
+    padding: 5px;
+    list-style-type: none;
+    margin: 5px;
+}
+
+nav li:hover{
+    background-color: green;
+}
+
+footer{
+    grid-area: f;
+    background-color: red;
+    height: 50px;
+    text-align: center;
+    color: white;
+    padding-top: 15px;
+}
+
+aside{
+    grid-area: as;
+}
+
+article{
+    grid-area: ar;
+    text-align: justify;
+    font-size: 10px;
+    clear: both;
+}
+
+article img{
+    float: right;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    margin: 5px;
+}
+
+article h2{
+    font-size: 15px;
+    color: #ff1a1a;
+    font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+
+aside img{
+    display: block;
+    width: 100%;
+    max-width: 150px;
+    margin-bottom: 10px;
+    border: 1px rgb(255, 101, 101) solid;
+}
+
+@media only screen and (max-width: 700px) {
+    main{
+        grid-template-areas: 
+        'h'
+        'n'
+        'ar' 
+        'as'
+        'f';
+    }
+}
